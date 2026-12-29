@@ -1,0 +1,26 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+crazy:
+  greeting: Hello World!
+  health: UP
+
+logging:
+  level:
+    root: INFO
+  console:
+    enabled: true
+  threshold:
+    console: TRACE
+    file: TRACE
+  file:
+    name: "" # e.g. logs/crazy.log
+    max-size: 10485760 # bytes, 0 disables rotation
+    max-history: 5
+  pattern:
+    console: "%d [%t] %-5p %c - %m%n"
+    file: "%d [%t] %-5p %c - %m%n"
+  async:
+    enabled: false
+    queue-capacity: 4096
+    overflow: block

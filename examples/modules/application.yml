@@ -1,0 +1,7 @@
+crazy:
+  modules:
+    enabled: true
+    directory: modules
+
+greeting:
+  message: Hello from module

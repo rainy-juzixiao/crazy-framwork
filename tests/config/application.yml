@@ -1,0 +1,6 @@
+crazy:
+  test:
+    port: 10
+    name: Crazy
+    enabled: true
+    rate: 1.25
